@@ -1,5 +1,3 @@
-import path from "path";
-import { fileURLToPath } from "url";
-const __filename = fileURLToPath(import.meta.url);
+const __filename = import.meta.filename;
 
 console.log(path.basename(__filename));

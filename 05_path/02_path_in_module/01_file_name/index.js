@@ -1,5 +1,3 @@
-import {fileURLToPath} from "url";
+const __filename = import.meta.filename;
 
-const __filename = fileURLToPath(import.meta.url);
-
-console.log(__filename)
+console.log(__filename);
